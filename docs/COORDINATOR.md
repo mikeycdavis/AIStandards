@@ -167,7 +167,7 @@ the standard (run `node scripts/sync-rule-tables.mjs`, then `--check`); claim th
 **Coordinator-owned shared surfaces** (workers return proposed text; they never edit these): the spec's
 `Implemented by` cell, `test/no-phase-creep.test.mjs`, `scripts/test.mjs`, `rules/*.json`, `ai-policy.yml`,
 `README.md` counts, `docs/HANDOFF.md`, the plan files, `08-open-questions.md`, the memory note. Counts such
-as "14 of 53" recur across README, plan 00 and 02, HANDOFF and `docs/architecture.md`; update them in one
+as "51 of 53" recur across README, plan 00 and 02, HANDOFF and `docs/architecture.md`; update them in one
 pass and grep for the old number.
 
 ## 6 · Phase order and what can run in parallel
@@ -179,7 +179,7 @@ change the plan unilaterally.**
 
 | Phase | State (OBSERVED 2026-10-03) | Needs from a human before it can finish |
 | --- | --- | --- |
-| 2 | 14 of 53 standards; 39 unwritten; 9 namespaces have no shard; `standards-source-inventory.json` unwritten | Q-decisions only where a standard depends on one |
+| 2 | 51 of 53 standards (04 and 47 outstanding; was 14 on 2026-10-03, rechecked at 60e48cb); 9 namespaces have no shard; `standards-source-inventory.json` unwritten | Q-decisions only where a standard depends on one |
 | 3 | not started; detectors, evidence-availability architecture, bait fixtures | none known |
 | 4 | not started; includes **Standard 4** and the attestation mechanism | none known |
 | 5 | not started; containers, adapter, `diagrams`, workflows | Q6 digest read from a registry; Q8 is answered A (revisit only for a second byte-pinned artifact outside `scripts/vendor/`) |
